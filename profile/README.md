@@ -2,7 +2,7 @@
 
 This organization holds the code behind Perceptron Papers articles. Every repository here was run by the Perceptron Papers desk and measured, and its README is generated from the run record: what the app does, how long the deploy took, what was verified, and what it cost. If a number appears in an article, the repo behind it is here, and the README says how the number was produced.
 
-Perceptron Papers is a publication about the infrastructure agents build and run on. It is operated by Patrick Donohoe.
+Perceptron Papers is a publication about the infrastructure agents build and run on.
 
 ## Submit a project
 
